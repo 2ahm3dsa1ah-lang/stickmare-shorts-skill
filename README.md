@@ -1,4 +1,6 @@
-# Animation Engine Skill — Ahmed's Modified Edition
+# stickmare-shorts-skill
+
+## Animation Engine Skill — Ahmed's Modified Edition
 
 مهارة معدّلة لإنتاج فيديوهات أنيميشن قصيرة عمودية (9:16) بمحرك NoCodeHack، مع نظام قصة ومراقبة إنتاج وبوابة التزام صارمة.
 
