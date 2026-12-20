@@ -1,1 +1,1 @@
-# Skill-Video-of-stick-on-shorts-
+# stickmare-shorts-skill
